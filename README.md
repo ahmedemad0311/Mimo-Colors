@@ -6,4 +6,4 @@ A colour generator that builds a matching palette every time, showing each colou
 
 > مولّد ألوان بيعمل بالِت متناسق كل مرة، بتعرض كود HEX لكل لون وتنسخه بنقرة وتجرّب بالِت تاني.
 
-Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 330 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
+Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 340 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
